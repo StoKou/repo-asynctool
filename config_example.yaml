@@ -1,0 +1,28 @@
+# Runner configuration for AsyncTool.
+runner:
+  # Model name must exist in AsyncTool/constants/model_config.py.
+  model_name: "Deepseek-V3.1"
+  temperature: 0.0
+  is_local: false
+
+  # Use a small value for the first smoke test. Set -1 to run all tasks.
+  task_nums: 2
+  max_workers: 4
+  timeout_seconds: 120
+
+  # Simulated tool latency range, in seconds.
+  min_time: 1
+  max_time: 1
+
+  # Benchmark input and output paths, relative to the repository root.
+  input_path: "./AsyncTool/data/bench/712/bench.json"
+  save_path_dir: "./results/bench_712"
+
+  # Task configuration.
+  parallel_num: 1
+  is_cross: false
+  with_replacement: false
+
+  # Interaction configuration.
+  max_interact_epoch: 25
+  filter_func: true

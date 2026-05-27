@@ -1,0 +1,15 @@
+[[allowlists]]
+description = "Allow only known synthetic benchmark credential-like fields in the released bench file."
+condition = "AND"
+paths = [
+  '''^AsyncTool/data/bench/712/bench\.json$''',
+]
+regexes = [
+  '''(?i)(access_token|token|session_id|password)['"]?\s*[:=]\s*['"][A-Za-z0-9_!.-]+['"]''',
+  '''\b[A-Za-z0-9_]*token[A-Za-z0-9_]*\b''',
+  '''\b(abc123xyz|abc123token|zyx987cba|aussie_budget_xyz)\b''',
+  '''\b(password123|superSecret!|top_secret_news|test_password|secure_data_pass)\b''',
+  '''(?i)(card_number|binding_card)['"]?\s*[:=]\s*['"]?[0-9-]{12,19}['"]?''',
+  '''\b[0-9]{4}-[0-9]{4}-[0-9]{4}-[0-9]{4}\b''',
+  '''\b[0-9]{16}\b''',
+]
