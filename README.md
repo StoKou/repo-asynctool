@@ -49,10 +49,10 @@ Coming soon.
 ## Citation
 
 ```bibtex
-@misc{asynctool2026,
-  title  = {AsyncTool: Evaluating the Asynchronous Function Calling Capability under Multi-Task Scenarios},
-  author = {Anonymous},
-  year   = {2026},
-  note   = {Code coming soon}
+@misc{shi2026asynctool,
+  title        = {AsyncTool: Evaluating the Asynchronous Function Calling Capability under Multi-Task Scenarios},
+  author       = {Shi, Kou and Zhang, Ziao and Huang, Shiting and Nie, Avery and Fang, Zhen and Wang, Qiuchen and Chen, Lin and Chen, Huaian and Chen, Zehui and Zhao, Feng},
+  year         = {2026},
+  note         = {Preprint}
 }
 ```
